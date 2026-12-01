@@ -19,15 +19,21 @@
 </head>
 <body>
 <h1>Skymaps privacy policy</h1>
-<p>Last updated November 25, 2026.</p>
+<p>Last updated November 30, 2026.</p>
 <p>Skymaps is a weather and stargazing app. The list of services below is every hostname the app contacts.</p>
 <h2>The short version</h2>
-<p>Skymaps has no account, no advertising and no tracking, and it does not watch how you use the app. Nothing you do
-in the app is recorded anywhere, with one exception you choose: if you agree to share them, your Think of a Place
-games, the ones Atlas guesses and the ones it gets wrong. They are kept against a random access key for your install,
+<p>Skymaps has no account, no advertising and no tracking. Three things leave your phone beyond the requests each
+screen needs, and you control each one:</p>
+<ul>
+<li><strong>Anonymous usage stats</strong>, on unless you turn off Share Usage Stats: which screens and features get used, sent to
+Skymaps' own stats server with no identifier for you or your device.</li>
+<li><strong>Notifications from the Skymaps server</strong>, only if you turn on weather or sky notifications: a push token and the
+area you get alerts for, rounded to about 1 km (0.7 mile), so warnings reach you even with the app closed.</li>
+<li><strong>Think of a Place games</strong>, if you agree to share them: the ones Atlas guesses and the ones it gets wrong. They are kept against a random access key for your install,
 never your name, email or an account, and you can delete them from the app. Game Center is also your choice, and off
 until you turn it on. Steps from Apple Health, if you turn them on for your trips, are read on the device and never
-leave it.</p>
+leave it.</li>
+</ul>
 <h2>What stays on your device</h2>
 <p>Your pinned places, settings, observing log, and what Think of a Place has learned from your games and the places
 you taught it. They live in the app's storage, are not sent to any server of ours, and are removed when you delete
@@ -72,6 +78,28 @@ anything that identifies you. You can decline and search for places instead.</li
 <li><strong>Places you search for</strong>, sent to Apple Maps.</li>
 <li><strong>Trips you plan</strong> stay on your device. Their weather is asked for the destination's coordinate from the same
 weather services as any other place.</li>
+<li><strong>Anonymous usage stats, unless you turn them off</strong> (Settings, General, Privacy, Share Usage Stats). The app
+sends which tab, screen or feature was used (for example, the radar opened or a trip created, never which place),
+the outcome of a Think of a Place game (who won and how many questions, never the place), whether a plan is
+active and which plan a purchase was, and once a day a few settings: background style, palette, voice, units,
+weather source and which tabs are on. With them go the app version, iOS version, language and device model, and a
+random number for the current session that lives only in memory and is replaced after an hour without use. No
+location, place name, search, anything you type, or identifier for you, your device or your install is ever
+sent. They go to <code>stats.protes.fyi</code>, the developer's own server (running Aptabase), which works out a country and
+region from the connection's address and keeps those, never the address itself. It also keeps a daily count of
+visitors, made from the address and the app's version line under a code that changes every day, so the same
+phone can't be followed from one day to the next. Stats are kept up to five years, are seen only by the
+developer, and are never shared or sold. Turning the switch off stops them at once and drops anything waiting
+to be sent. Widgets and the Apple Watch send none.</li>
+<li><strong>Notifications from the Skymaps server, if you turn them on.</strong> See "Notifications" below for exactly what the
+server keeps.</li>
+<li><strong>Plans and purchases.</strong> If you subscribe to a Skymaps plan, Apple handles the purchase under its own terms; the
+app never sees your payment details or Apple Account. The app checks which plan you have on the phone. The only
+places your plan goes are the usage stats (whether a plan is active, and which plan a purchase was) and, with
+notifications on, the Skymaps server, so it sends only the notifications your plan includes.</li>
+<li><strong>Beta feedback, in test builds only.</strong> Send Beta Feedback opens an email to the developer in your own mail app.
+Nothing is sent until you send it, and it carries what you write, any screenshots you attach, and the app
+version, device model, iOS version and language, which the screen shows before you send.</li>
 <li><strong>What's Next picks, from earlier versions only.</strong> Versions before 2026.43.4 had a What's Next screen for voting
 on ideas, which sent the features you picked with your install's access key and a random install number. The
 screen is gone and the app sends no picks now. Updating to 2026.43.4 deleted the picks and the install number
@@ -88,7 +116,7 @@ numbers in it (such as a street address) are never sent. Unsent games wait on th
 day at most, the app downloads everyone's combined totals, which carry nothing about you.</li>
 </ul>
 <p>No other identifier for you, your device or your install is sent anywhere. Only requests to the Skymaps
-server carry the install's access key.</p>
+server carry the install's access key, and only the notification registration carries a push token.</p>
 <h2>The services Skymaps contacts</h2>
 <ul>
 <li><strong>Weather and forecasts:</strong> <code>api.weather.gov</code>, Apple WeatherKit, <code>open-meteo.com</code> (including its air quality,
@@ -130,7 +158,10 @@ asked for by the resort's area; in the US, <code>wcc.sc.egov.usda.gov</code> (th
 list is downloaded whole and searched on the phone, so only a station number is sent; and <code>api.avalanche.org</code> for
 the avalanche danger map, downloaded whole for everyone. Only resort coordinates are sent, never yours, though
 asking about a resort says the place shown, or a trip's destination, is within about 100 miles of it.</li>
-<li><strong>Think of a Place:</strong> <code>flights.protes.fyi</code>, this app's own server, described below.</li>
+<li><strong>Think of a Place and notifications:</strong> <code>flights.protes.fyi</code>, this app's own server, described below.</li>
+<li><strong>Usage stats:</strong> <code>stats.protes.fyi</code>, the developer's own stats server, described above.</li>
+<li><strong>Plans:</strong> Apple's App Store, for the plans, their prices, purchases, Restore Purchases, Redeem Code and
+managing a subscription, all under Apple's terms.</li>
 <li><strong>Game Center, only if you turn it on</strong> (Awards, in Think of a Place): Apple's Game Center receives the awards you
 have earned and three totals, games won, best win streak and places taught, under your Game Center account and
 Apple's terms. Who can see them follows your Game Center settings. No place, answer or location goes to Game
@@ -147,7 +178,8 @@ only the destination, under their own policies; Skymaps has no navigation of its
 own page, such as a weather alert or a volcano observatory, opens in your browser.</p>
 <h2>The Skymaps server</h2>
 <p><code>flights.protes.fyi</code> is a small server run by the developer. Its name is historical: it was built to look up flight
-schedules, and the app no longer has any flight features. Today it holds Think of a Place's shared answers.</p>
+schedules, and the app no longer has any flight features. Today it holds Think of a Place's shared answers and, for
+installs that turn them on, what it needs to send notifications.</p>
 <p><strong>Access keys.</strong> To use the server, the app first proves with Apple's App Attest that it is a genuine copy of
 Skymaps. The server then issues the install a random access key, not derived from you, your phone or any Apple
 identifier. App Attest tells the server only that the app is genuine. A device that can't use App Attest doesn't use
@@ -183,12 +215,29 @@ install number, place, position or date, and can only be matched by the server w
 answer again; a marker also records an install left out for spam, so deleting does not undo that. Forget does not
 delete the install's App Attest key and access key fingerprint, which the app needs to keep using the server; the
 daily counts of key requests and downloads go after seven days as usual.</p>
-<p><strong>Not stored:</strong> your location, and your IP address beyond ordinary connection handling. Traffic passes through
+<p><strong>Notifications.</strong> See "Notifications" below.</p>
+<p><strong>Not stored:</strong> your precise location, and your IP address beyond ordinary connection handling. Traffic passes through
 Cloudflare, which handles addresses under its own policy.</p>
 <p>Nothing the server holds is shared with or sold to anyone.</p>
 <h2>Notifications</h2>
-<p>Weather alerts, sky events, the morning digest and the rain countdown on the Lock Screen are made on your phone.
-The server sends no notifications and holds no push token.</p>
+<p>Your phone makes its own weather alerts, sky events, the morning digest and the rain countdown, as it always has.
+<strong>If you turn on weather or sky notifications</strong>, the app also registers your iPhone with the Skymaps server, so
+they reach you within about a minute, even with the app closed. In the US, severe weather warnings are sent this way
+to everyone who turns notifications on; Northern Lights alerts come with a Skymaps Sky plan, and rain soon and the
+Rain Countdown on the Lock Screen with a Skymaps Weather plan (Skymaps+ includes both).</p>
+<p><strong>What the server keeps for this:</strong> the iPhone's Apple push token; the National Weather Service zone and county codes
+for where your phone is; that place rounded to two decimal places (about 1 km, or 0.7 mile), never your precise
+location; which of these notifications are on, your alert settings, and which plan the install has; the Rain
+Countdown's own push token while one is showing; and which alerts, which aurora night and which rain it already
+sent, so nothing arrives twice. It is kept against the install's access key, never a name or account.</p>
+<p><strong>How the server uses it:</strong> it checks your rounded place against the Weather Service's active warnings
+(<code>api.weather.gov</code>, one list for everyone), the aurora's reach (<code>services.swpc.noaa.gov</code>, the same for everyone)
+and rain forecasts for that rounded place (<code>api.weather.gov</code> in the US, <code>api.met.no</code> elsewhere, and Apple
+WeatherKit), and sends notifications through Apple's push service. Each of those receives only the rounded place
+or nothing about you at all.</p>
+<p><strong>How long:</strong> while these notifications are on. Turning them all off deletes the registration at once. Deleting the
+app stops the push token working, and the server deletes a registration as soon as Apple reports its token gone, or
+30 days after the app last registered, whichever comes first.</p>
 <h2>Children</h2>
 <p>Skymaps is not directed at children and collects nothing that could identify anyone.</p>
 <h2>Changes</h2>
