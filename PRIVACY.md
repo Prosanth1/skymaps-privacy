@@ -1,261 +1,163 @@
 # Atlas: Weather & Night Sky privacy policy
 
-Last updated December 1, 2026.
+Last updated December 23, 2026.
 
-Atlas: Weather & Night Sky, called Atlas on your Home Screen and Skymaps before December 2026, is a weather and
-stargazing app. The list of services below is every hostname the app contacts.
+Atlas: Weather & Night Sky (called Atlas on your Home Screen, and Skymaps before December 2026) is a weather and
+stargazing app made by one independent developer ("we", "us"). Atlas has no account, no advertising and no
+tracking. We collect only what a feature needs to work. This policy says what that is, who receives it, and how
+to turn it off or delete it. We may update it; the date above changes with each update, and any change to what
+leaves your device is called out in the app's What's New screen.
 
-## The short version
+## Information collection and use
 
-Atlas has no account, no advertising and no tracking. Three things leave your phone beyond the requests each
-screen needs, and you control each one:
+Your pinned places, trips, Sky Journal, garden, recent searches and what Think of a Place has learned
+stay on your iPhone, as do your settings apart from the few in Aggregated Data Collection. They are never sent to us, and deleting the app removes them.
 
-- **Anonymous usage stats**, on unless you turn off Share Usage Stats: which screens and features get used, sent to
-  the app's own stats server with no identifier for you or your device.
-- **Notifications from the Atlas server**, only if you turn on weather or sky notifications: a push token and the
-  area you get alerts for, rounded to about 1 km (0.7 mile), so warnings reach you even with the app closed.
-- **Think of a Place games**, if you agree to share them: the ones Atlas guesses and the ones it gets wrong. They are kept against a random access key for your install,
-never your name, email or an account, and you can delete them from the app. Game Center is also your choice, and off
-until you turn it on. Steps from Apple Health, if you turn them on for your trips, are read on the device and never
-leave it.
+What may reach us:
 
-## What stays on your device
+- Anonymous usage stats: which features are used and a few settings (see Aggregated Data Collection);
+- An area around your phone, rounded to about 0.7 mile, if you turn on weather or sky notifications
+  or while a Rain Countdown shows;
+- Your Apple push token and notification choices, if notifications are on, and the Rain Countdown's push token while
+  one is showing;
+- Your plan, if notifications are on or while a Rain Countdown shows, so you get the notifications it includes;
+- Think of a Place games, only if you choose to share them;
+- A random access key the server gives your install, and a random number Think of a Place uses, so the server can
+  keep your games and notifications apart from other people's.
 
-Your pinned places, settings, observing log, and what Think of a Place has learned from your games and the places
-you taught it. They live in the app's storage, are not sent to any server of ours, and are removed when you delete
-the app. iCloud device backups include them under Apple's terms. The access key for the Atlas server (described
-below) is kept in the phone's keychain, on this device only, and is not included in backups.
+We use this information only to provide Atlas's forecasts, notifications and game, and to understand which
+features to improve. It is never sold, never used for advertising, and never linked to your name or Apple Account.
 
-Versions before 2026.43.4 also kept Home, Work and saved driving destinations on the phone. Updating to 2026.43.4
-deleted them, and the app no longer has maps or driving.
+## Location information
 
-**Steps from Apple Health.** If you tap Show Steps on a trip or on the Trip Passport, Atlas asks Apple Health for
-permission to read two things: your step count and your walking and running distance. Nothing is asked before that
-tap. Atlas reads them only for your trips' days, adds them up on the device and shows them on those screens. It
-never writes anything to Health, keeps the totals only in memory while the app is open, and never sends your steps
-to any server, ours or anyone else's. They are not used for advertising, sold, or shared. You can turn the access off
-at any time in Settings, Privacy & Security, Health, Atlas.
+Location is your choice. If you allow it, iOS works out your iPhone's location and Atlas uses it to show weather
+and send notifications for where you are. If you decline, you can search for places instead.
 
-**Sample trips.** Until you remove them, the Trips tab and the Trip Passport show a few made-up sample trips beside
-your own, clearly labeled, with made-up weather and steps that are built into the app. Showing them contacts no service
-and reads nothing from Health, and a shared passport picture leaves them out.
+Your location is sent with the weather and map requests for that place, to the data providers below. Some of these
+requests (MET Norway, Météo-France, OpenWeather, Copernicus, Google, Open-Meteo's past
+weather and NOAA's space weather) go through our server first, with the
+place rounded to about 0.7 mile, so those providers see only our server. The rest go straight from your iPhone.
 
-**Sky Journal.** While Remember Each Day is on (Settings, General, Sky Journal), Atlas notes which place your
-iPhone was in each day, so the journal can show your own year of weather and sky, trips included. It uses only the
-locations the app already gets: the Weather tab loading your location, and, if you turned on Keep Location Current
-While Traveling, the moves iOS already reports for it. It asks for no new permission and does no extra tracking. Each
-place is kept rounded to about 1 km (0.7 mile), with its town's name (never a street address), the days you were
-there and the names of weather alerts in force there. It is kept only on this device, in a folder of its own, and is
-never sent to our server or shared. To name a place's town, the app uses the same Apple lookup the Weather tab makes
-for your location. Clear Sky Journal History deletes it, and turning the switch off stops it. To fill in each day's
-weather, the app asks Open-Meteo for those dates at a point on its weather grid, about 28 km (17 miles) across,
-the same way it asks for any place's weather, and those answers are not kept in the app's network cache; the
-journal itself is worked out on the phone.
+Keep Location Current While Traveling lets alerts follow you. It runs only while weather notifications or a
+Northern Lights alert need it. Sky Journal can note which town you were in each day, rounded to about 0.7 mile,
+on your iPhone only.
 
-**Garden and Lawn.** Crops you mark as planted are kept only on this device, each with the day you marked it and
-the place rounded to about 1 km (0.7 mile), so frost warnings can name them. Clear Planted Crops (Settings, General,
-Garden and Lawn) removes them. Frost dates, hardiness zones and ground water hardness are built into the app, so
-looking them up sends nothing. The soil type found for a place is kept on the device, by the place rounded to about
-1 km (0.7 mile), so it is asked for once.
+## Health information
 
-**Recent place searches.** The place search remembers the last five places you picked that aren't saved, so you
-can pick them again. They are kept only on this device and are never sent anywhere. Clear in the Recent heading, or
-swiping one away, removes them. Searching itself goes to Apple Maps, as it always has.
+If you tap Show Steps on a trip, Atlas reads your step count and walking and running distance for the trip's days from Apple
+Health. The totals stay on your iPhone while the app is open. Atlas never writes to Health and never sends your
+steps anywhere. You can turn access off in Settings › Privacy & Security › Health › Atlas.
 
-The Why screen can shorten the National Weather Service's forecast discussion using Apple's on-device model. That
-happens on the phone, with text the app already downloaded, and nothing is sent anywhere.
+## Sharing information
 
-## What leaves your device
+Atlas never shares anything by itself. When you share a forecast, radar picture, game or Trip Passport, you choose
+where it goes, and it holds only what you see. Directions open in Apple Maps or Waze, which receive only the
+destination.
 
-- **Your location, if you allow it**, as a coordinate sent with weather and map requests. It is not stored with
-  anything that identifies you. You can decline and search for places instead.
-- **Places you search for**, sent to Apple Maps.
-- **Trips you plan** stay on your device. Their weather is asked for the destination's coordinate from the same
-  weather services as any other place.
-- **Anonymous usage stats, unless you turn them off** (Settings, General, Privacy, Share Usage Stats). The app
-  sends which tab, screen or feature was used (for example, the radar opened or a trip created, never which place),
-  the outcome of a Think of a Place game (who won and how many questions, never the place), whether a plan is
-  active and which plan a purchase was, and once a day a few settings: background style, palette, voice, units,
-  weather source and which tabs are on. With them go the app version, iOS version, language and device model, and a
-  random number for the current session that lives only in memory and is replaced after an hour without use. No
-  location, place name, search, anything you type, or identifier for you, your device or your install is ever
-  sent. They go to `stats.protes.fyi`, the developer's own server (running Aptabase), which works out a country and
-  region from the connection's address and keeps those, never the address itself. It also keeps a daily count of
-  visitors, made from the address and the app's version line under a code that changes every day, so the same
-  phone can't be followed from one day to the next. Stats are kept up to five years, are seen only by the
-  developer, and are never shared or sold. Turning the switch off stops them at once and drops anything waiting
-  to be sent. Widgets and the Apple Watch send none.
-- **Notifications from the Atlas server, if you turn them on.** See "Notifications" below for exactly what the
-  server keeps.
-- **Plans and purchases.** If you subscribe to an Atlas plan, Apple handles the purchase under its own terms; the
-  app never sees your payment details or Apple Account. The app checks which plan you have on the phone. The only
-  places your plan goes are the usage stats (whether a plan is active, and which plan a purchase was) and, with
-  notifications on, the Atlas server, so it sends only the notifications your plan includes.
-- **Beta feedback, in test builds only.** Send Beta Feedback opens an email to the developer in your own mail app.
-  Nothing is sent until you send it, and it carries what you write, any screenshots you attach, and the app
-  version, device model, iOS version and language, which the screen shows before you send.
-- **What's Next picks, from earlier versions only.** Versions before 2026.43.4 had a What's Next screen for voting
-  on ideas, which sent the features you picked with your install's access key and a random install number. The
-  screen is gone and the app sends no picks now. Updating to 2026.43.4 deleted the picks and the install number
-  kept on the phone, and the server deleted every pick it had received on October 24, 2026.
-- **Think of a Place games, won or lost, if you agree.** Before the first game would be shared, a one-time sheet
-  explains what is shared and asks: Share to Help Atlas or Don't Share. Nothing is sent before you choose, and the
-  Help Atlas Learn switch, on the game's start screen and on the "Which Place Was It?" screen, turns it off at any
-  time, including for games still waiting. Earlier versions shared only the games Atlas got wrong; if you
-  agreed then, the sheet asks once more, on the first game Atlas guesses, before any of those is shared. A shared
-  game holds the place (or, for a place that isn't in Atlas's list, its name from Apple Maps, its country and
-  its position rounded to about 11 km), your answers, whether Atlas won, and how many guesses it used, with your
-  access key and a random install number used only by Think of a Place. Your location, anything you type, and any place name with
-  numbers in it (such as a street address) are never sent. Unsent games wait on the phone for up to 30 days. Once a
-  day at most, the app downloads everyone's combined totals, which carry nothing about you.
+## Third-party data processors
 
-No other identifier for you, your device or your install is sent anywhere. Only requests to the Atlas
-server carry the install's access key, and only the notification registration carries a push token.
+Atlas gets weather, radar, sky and map data from public and commercial data services. Each receives only what its
+request needs, usually a place or the area of the map shown, and never anything that identifies you. The services
+used by Atlas include:
 
-## The services Atlas contacts
+- Apple Weather and Apple Maps
+- The US National Weather Service, NOAA and its Storm Prediction, Space Weather Prediction and Hurricane Centers
+- Open-Meteo
+- MET Norway
+- Météo-France
+- OpenWeather
+- Copernicus (the European Union's Earth observation program)
+- Google (pollen outside Europe)
+- The EPA's AirNow
+- Environment and Climate Change Canada
+- Deutscher Wetterdienst (Germany)
+- The Finnish Meteorological Institute
+- EUMETNET and EUMETSAT
+- The Japan Meteorological Agency, the Korea Meteorological Administration and Taiwan's Central Weather
+  Administration
+- Argentina's Servicio Meteorológico Nacional
+- NASA, the USGS, the USDA, the Iowa Environmental Mesonet, GDACS, avalanche.org, ISRIC, OpenStreetMap and
+  CelesTrak
 
-- **Weather and forecasts:** `api.weather.gov`, Apple WeatherKit, `open-meteo.com` (including its air quality,
-  archive and ensemble endpoints), `www.spc.noaa.gov`, `services.swpc.noaa.gov`, and `services.arcgis.com` for
-  the EPA's AirNow air quality monitors near a place in the US, Canada and Mexico, asked for by its position
-  rounded to about 1 km (0.7 mile).
-- **Sky Journal:** `archive-api.open-meteo.com` and `api.open-meteo.com` for the weather of the days in it, asked
-  for by a grid point about 28 km (17 miles) across and the dates, and `services.swpc.noaa.gov` for the planetary
-  Kp, the same for everyone.
-- **Trip Passport:** `historical-forecast-api.open-meteo.com`, and `archive-api.open-meteo.com` for trips before
-  2022 or days it lacks, for the weather each past trip's days actually had, asked for by the trip destination's
-  position and dates. The Passport itself is worked out on the phone.
-- **Tides and surf:** `api.tidesandcurrents.noaa.gov` and `www.ndbc.noaa.gov`. Their station lists are
-  downloaded whole and the nearest station is found on the phone, so only a station number is sent. The wave
-  forecast comes from `api.weather.gov` for a point a few kilometers offshore of the place shown.
-- **Hazards:** `earthquake.usgs.gov`, `volcanoes.usgs.gov`, `services3.arcgis.com` (wildfire).
-- **Radar:** `opengeo.ncep.noaa.gov` (radar images), `mapservices.weather.noaa.gov` (warnings, forecast
-  amounts, fronts, station winds, the temperature map, tropical storm cones and winds), `nowcoast.noaa.gov` (satellite, lightning), `geo.weather.gc.ca` (lightning in Canada, asked for the area of the map shown), `www.nhc.noaa.gov` and `www.gdacs.org` (the tropical storms, each list the same for everyone),
-  `satepsanone.nesdis.noaa.gov` (smoke), `services.arcgis.com` (the EPA's AirNow air quality map and its monitors, the
-  same for everyone), `services3.arcgis.com` (wildfires in view) and `mesonet.agron.iastate.edu` (the 12-hour forecast; the storm cells, one file for everyone),
-  asked for the area of the map shown. `digital.weather.gov` (the Weather Service's sky cover forecast, for the
-  Clear Tonight layer) is asked for the area of the map shown, and, for a spot you tap, for a box about 3 km
-  (2 miles) across around it. The soil temperature layer asks `gibs.earthdata.nasa.gov` (NASA's soil temperature
-  map) for the area of the map shown, and, for a spot you tap, for a box about 6 km (4 miles) across around it,
-  and `api.open-meteo.com` for the soil temperature now at that spot, rounded to about 11 km (7 miles).
-- **Garden and Lawn:** `api.open-meteo.com` for the soil temperature, soil moisture and air temperature at the
-  place, rounded to about 1 km (0.7 mile). For the soil type, when the Garden and Lawn screen is opened: in the US
-  `sdmdataaccess.sc.egov.usda.gov` (the USDA's soil survey) and elsewhere, or when it has no answer,
-  `rest.isric.org` (ISRIC SoilGrids), each sent the place rounded to about 1 km (0.7 mile). Where there are no
-  frost dates, the place's 30-year averages from `archive-api.open-meteo.com`, the same request Monthly Averages
-  makes.
-- **Dark sky:** `gibs.earthdata.nasa.gov`, NASA's night-lights map tiles for the area around the place shown. Drive
-  times to darker skies come from Apple Maps.
-- **Skiing:** the list of ski areas is built into the app, so finding the ones near a place sends nothing. For a
-  resort near the place shown, in ski season, for a resort picked on the Skiing screen (which lists those within
-  about 100 miles), and for a trip's destination resort in any month: `api.open-meteo.com` for its forecast at its
-  base and summit, asked for by the resort's own position; `overpass-api.de` (OpenStreetMap) for its trail map,
-  asked for by the resort's area; in the US, `wcc.sc.egov.usda.gov` (the USDA's SNOTEL snow stations), whose station
-  list is downloaded whole and searched on the phone, so only a station number is sent; and `api.avalanche.org` for
-  the avalanche danger map, downloaded whole for everyone. Only resort coordinates are sent, never yours, though
-  asking about a resort says the place shown, or a trip's destination, is within about 100 miles of it.
-- **Think of a Place and notifications:** `flights.protes.fyi`, this app's own server, described below.
-- **Usage stats:** `stats.protes.fyi`, the developer's own stats server, described above.
-- **Plans:** Apple's App Store, for the plans, their prices, purchases, Restore Purchases, Redeem Code and
-  managing a subscription, all under Apple's terms.
-- **Game Center, only if you turn it on** (Awards, in Think of a Place): Apple's Game Center receives the awards you
-  have earned and three totals, games won, best win streak and places taught, under your Game Center account and
-  Apple's terms. Who can see them follows your Game Center settings. No place, answer or location goes to Game
-  Center, and nothing from Game Center reaches the Atlas server. The app also reads your own awards and totals
-  from Game Center, on your iPhone, to show them on the Awards screen. Signing out of Game Center in Settings stops
-  both.
-- **Sky:** `celestrak.org`.
-- **Places:** Apple Maps, for place search, the name of the place at a coordinate, parks, beaches and other places to go
-  near the place shown, and the maps in Think of a Place. When the app isn't in English, Think of a Place also asks Apple Maps for
-  the name of a city Atlas is about to guess, to show it in your language. Directions to a spot open in the Apple Maps or Waze app, which receive
-  only the destination, under their own policies; Atlas has no navigation of its own.
+Please see these services' own privacy policies for how they handle data. Links to a source's own page open in
+your browser under that site's policy.
 
-Each receives only what its request needs: almost always a coordinate or something you typed. A link to a source's
-own page, such as a weather alert or a volcano observatory, opens in your browser.
+## Advertising
 
-## The Atlas server
-
-`flights.protes.fyi` is a small server run by the developer. Its name is historical: it was built to look up flight
-schedules, and the app no longer has any flight features. Today it holds Think of a Place's shared answers and, for
-installs that turn them on, what it needs to send notifications.
-
-**Access keys.** To use the server, the app first proves with Apple's App Attest that it is a genuine copy of
-the app. The server then issues the install a random access key, not derived from you, your phone or any Apple
-identifier. App Attest tells the server only that the app is genuine. A device that can't use App Attest doesn't use
-the server, and the app says so.
-
-**What it stores:**
-
-- For each install: the public half of its App Attest key, Apple's attestation receipt, a fingerprint of its
-  access key, and when the install registered and was last issued a key.
-- How many times a day each install asked for an access key and downloaded Atlas's totals, kept seven days.
-
-**Think of a Place.** Games are not kept as games. For each place and question, the server keeps your install's
-latest answer (one voice per install, for the 150 places it played most recently), plus the places your games named
-that aren't in Atlas's built-in list, ones you taught or that Atlas guessed (name, country and position rounded to
-about 11 km, up to 30). Beside them: games won and lost, the install number its first game came with, when your install first and
-last sent a game, when each answer was last given, games sent per day (kept seven days), and whether the install was
-left out for sending far more than a person plays or the same answer every time. What it shares with players is
-totals only: how many installs gave each answer, once at least three have, and taught places once at least three
-installs taught the same one within about 25 km. From these totals it also works out, and shares, how many installs
-played each place and each country (once at least three have), and how consistently players answer each question. No key, install number or individual answer is ever shared. The
-developer sees the same totals, which installs were left out, and can keep a taught name out of them. Your answers
-are kept until you delete them or the game is retired.
-
-**Forget What Atlas Learned** (Settings, Tabs) deletes everything tied to your install's games, including any sent
-under its install number before it had an access key, or, for games sent since November 2026, with the same install number under an earlier access key the app replaced: answers, taught places, game counts and games sent per day.
-The app retries until the server confirms. After the app is deleted and installed again on the same iPhone, Forget
-still reaches the games sent with the install's access key, which stays in the phone's keychain. It may not reach games
-sent from earlier versions under the install number alone, before the install had an access key, because that number
-is removed with the app. On another iPhone, or once the keychain no longer holds the key (after the phone is erased,
-for example), the app gets a new access key, and Forget cannot reach games sent with the old one. Just before
-the delete, your latest answers and taught places are added to plain counts that hold no key, install number or date, so Atlas keeps what it learned without anything pointing back to you. Each count has a
-ceiling, and installs left out for spam add nothing. So that one install counts once however often it deletes and
-plays again, the server keeps a scrambled marker for each answer or taught place it added. A marker holds no key,
-install number, place, position or date, and can only be matched by the server when the same install sends the same
-answer again; a marker also records an install left out for spam, so deleting does not undo that. Forget does not
-delete the install's App Attest key and access key fingerprint, which the app needs to keep using the server; the
-daily counts of key requests and downloads go after seven days as usual.
-
-**Notifications.** See "Notifications" below.
-
-**Not stored:** your precise location, and your IP address beyond ordinary connection handling. Traffic passes through
-Cloudflare, which handles addresses under its own policy.
-
-Nothing the server holds is shared with or sold to anyone.
+Atlas has no advertising. Nothing you do in Atlas is used to target or measure ads, and nothing is sold.
 
 ## Notifications
 
-Your phone makes its own weather alerts, sky events, the morning digest and the rain countdown, as it always has.
-**If you turn on weather or sky notifications**, the app also registers your iPhone with the Atlas server, so
-they reach you within about a minute, even with the app closed. In the US, severe weather warnings are sent this way
-to everyone who turns notifications on; Northern Lights alerts come with the Atlas Night plan, and rain soon and the
-Rain Countdown on the Lock Screen with the Atlas Day plan (Atlas Max includes both).
+Your iPhone works out most alerts itself. If you turn on weather or sky notifications, Atlas also registers with
+our server so alerts reach you within about a minute, even with the app closed. A Rain Countdown on your Lock Screen
+registers the same way while it shows. The server keeps your push token, the Rain Countdown's push token, your
+notification choices, your plan and an area rounded to about 0.7 mile, never your precise location, against your
+install's random access key, never a name or account. Turning notifications off deletes this at once, unless a Rain Countdown is
+showing. After you delete the app, or once Atlas stops registering, it is deleted when Apple reports the token
+gone, or within 30 days.
 
-**What the server keeps for this:** the iPhone's Apple push token; the National Weather Service zone and county codes
-for where your phone is; that place rounded to two decimal places (about 1 km, or 0.7 mile), never your precise
-location; which of these notifications are on, your alert settings, and which plan the install has; the Rain
-Countdown's own push token while one is showing; and which alerts, which aurora night and which rain it already
-sent, so nothing arrives twice. It is kept against the install's access key, never a name or account.
+## Think of a Place and Game Center
 
-**How the server uses it:** it checks your rounded place against the Weather Service's active warnings
-(`api.weather.gov`, one list for everyone), the aurora's reach (`services.swpc.noaa.gov`, the same for everyone)
-and rain forecasts for that rounded place (`api.weather.gov` in the US, `api.met.no` elsewhere, and Apple
-WeatherKit), and sends notifications through Apple's push service. Each of those receives only the rounded place
-or nothing about you at all.
+Before a game would be shared, Atlas asks whether to share it. Nothing is sent before you choose, and the Help Atlas
+Learn switch turns it off at any time. A shared game holds the place and your answers, with your install's random access key and Think of a Place's
+random number, never your location or anything you typed. We share only totals, and only once at least three installs agree.
 
-**How long:** while these notifications are on. Turning them all off deletes the registration at once. Deleting the
-app stops the push token working, and the server deletes a registration as soon as Apple reports its token gone, or
-30 days after the app last registered, whichever comes first.
+Game Center is off until you turn it on in Think of a Place's Awards. Then Apple receives your awards and three
+totals under your Game Center account and Apple's terms.
+
+## Aggregated data collection
+
+Atlas sends anonymous usage stats to our own server: which tabs, screens and features are used (never which
+place), game outcomes (never the place), plan and purchase outcomes, whether the app came from the App Store or
+TestFlight, and once a day a few settings, such as appearance, palette, app icon, units, weather source, which
+tabs, cards and notifications are on, and the order of the Weather tab's cards. With them go the app and iOS
+versions, language, device model and a random session number, replaced after an hour without use. The server works out a country
+and region from the connection and keeps those, never your address. Stats hold no location, nothing you type and
+no lasting identifier for you or your device: the daily visitor count uses a code that changes every day, so a
+phone can't be followed from one day to the next. Stats are kept up to five years and seen only by us. Widgets and Apple Watch
+send none.
+
+## Plans and purchases
+
+Apple handles every purchase under its own terms. Atlas never sees your payment details or Apple Account.
+
+## Disclosure
+
+We may disclose information we hold if the law requires it, to protect the safety of others, or if Atlas is
+transferred to a new owner, who would be bound by this policy.
+
+## Security
+
+Our server accepts notification registrations and games only from genuine copies of Atlas, through Apple's App
+Attest, and traffic passes through
+Cloudflare. No security system can prevent every breach, but we keep as little as possible so there is little to
+expose.
+
+## Accessing or deleting your information
+
+- Deleting the app removes everything kept on your iPhone. Clear Sky Journal History, Clear Planted Crops and
+  Clear in Recent searches remove those sooner.
+- Turning notifications off deletes your registration on our server; one made for a Rain Countdown goes within
+  30 days.
+- Forget What Atlas Learned (Settings › Tabs) deletes your shared Think of a Place games. What Atlas learned from
+  them is kept only as plain counts that can't point back to you.
+- Usage stats hold nothing that could be traced to you, so there is nothing to look up or delete.
+- For a copy of what our server holds, email us at the address below.
 
 ## Children
 
-Atlas is not directed at children and collects nothing that could identify anyone.
+Atlas is not directed at children under 13 and collects nothing that could identify anyone. If you believe a child
+has shared Think of a Place games, Forget What Atlas Learned deletes them, or email us and we will.
 
-## Changes
+## International transfers
 
-The date at the top changes with any update, and any change to what leaves your device is called out in the app's
-What's New screen.
+Our server is in the United States. By using Atlas you understand that the information above may be processed
+there and by the data services listed, whose laws may differ from those where you live.
+
+## Every service Atlas contacts
+
+The data services above are reached at: `api.weather.gov`, `weatherkit.apple.com`, `api.open-meteo.com`, `archive-api.open-meteo.com`, `historical-forecast-api.open-meteo.com`, `air-quality-api.open-meteo.com`, `ensemble-api.open-meteo.com`, `www.spc.noaa.gov`, `services.swpc.noaa.gov`, `ssl.smn.gob.ar`, `maps.dwd.de`, `opendata.dwd.de`, `api.weather.gc.ca`, `opengeo.ncep.noaa.gov`, `mapservices.weather.noaa.gov`, `nowcoast.noaa.gov`, `digital.weather.gov`, `openwms.fmi.fi`, `geo.weather.gc.ca`, `www.jma.go.jp`, `mesonet.agron.iastate.edu`, `www.nhc.noaa.gov`, `www.gdacs.org`, `satepsanone.nesdis.noaa.gov`, `gibs.earthdata.nasa.gov`, `services.arcgis.com`, `services3.arcgis.com`, `view.eumetsat.int`, `mrms.ncep.noaa.gov`, `api.tidesandcurrents.noaa.gov`, `www.ndbc.noaa.gov`, `sdmdataaccess.sc.egov.usda.gov`, `rest.isric.org`, `wcc.sc.egov.usda.gov`, `overpass-api.de`, `api.avalanche.org`, `earthquake.usgs.gov`, `volcanoes.usgs.gov`, `celestrak.org`. Our own: `flights.protes.fyi` (the Atlas server; the name is left over from an old feature) and a self-hosted usage stats server. Apple: Apple Maps, WeatherKit, the App Store, Game Center and Apple's push service.
 
 ## Contact
 
-replyprasanth@gmail.com
+Questions about privacy: replyprasanth@gmail.com
