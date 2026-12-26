@@ -1,6 +1,6 @@
 # Atlas: Weather & Night Sky terms of use
 
-Last updated December 23, 2026.
+Last updated December 24, 2026.
 
 These terms cover your use of Atlas: Weather & Night Sky (called Atlas on your Home Screen), its widgets,
 its Apple Watch app and the Atlas server it talks to. Atlas is made by one independent developer ("we",
@@ -53,7 +53,7 @@ part of using Atlas; the privacy policy (Aggregated Data Collection) lists exact
 
 If you choose to share your Think of a Place games, you let us keep and use your answers and the places
 you teach to make the game better for everyone, as the privacy policy describes. Don't teach places with
-names that are offensive or that name a private person. Forget What Atlas Learned deletes your
+names that are offensive or that name a private person. Turning Help Atlas Learn off deletes your
 install's shared games; what Atlas learned is kept only as plain counts, as the privacy policy describes.
 
 ## 7. Game Center
